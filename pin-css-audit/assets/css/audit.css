@@ -1,0 +1,276 @@
+.pin-css-audit-launcher {
+	position: fixed;
+	right: 18px;
+	bottom: 18px;
+	z-index: 2147483646;
+	width: 52px;
+	height: 52px;
+	border: 2px solid #fff;
+	border-radius: 50%;
+	background: #0b5fff;
+	box-shadow: 0 8px 28px rgba(0, 0, 0, .3);
+	color: #fff;
+	font: 700 13px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	cursor: pointer;
+}
+
+.pin-css-audit-panel,
+.pin-css-audit-panel * {
+	box-sizing: border-box;
+}
+
+.pin-css-audit-panel {
+	position: fixed;
+	inset: 28px;
+	z-index: 2147483645;
+	display: flex;
+	flex-direction: column;
+	max-width: none;
+	margin: 0;
+	border: 1px solid #334155;
+	border-radius: 10px;
+	background: #f8fafc;
+	box-shadow: 0 24px 70px rgba(0, 0, 0, .45);
+	color: #172033;
+	font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	text-align: left;
+}
+
+.pin-css-audit-panel[hidden] {
+	display: none !important;
+}
+
+.pin-css-audit-panel.pin-css-audit-mode-bottom {
+	position: relative;
+	inset: auto;
+	z-index: 999999;
+	min-height: 500px;
+	margin: 40px 20px;
+}
+
+.pin-css-audit-header {
+	display: flex;
+	flex: 0 0 auto;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 14px 18px;
+	border-radius: 9px 9px 0 0;
+	background: #111827;
+	color: #fff;
+}
+
+.pin-css-audit-header strong,
+.pin-css-audit-header small {
+	display: block;
+}
+
+.pin-css-audit-header small {
+	margin-top: 2px;
+	color: #b9c2d0;
+}
+
+.pin-css-audit-header-actions {
+	display: flex;
+	gap: 8px;
+}
+
+.pin-css-audit-panel button {
+	min-height: 32px;
+	padding: 5px 10px;
+	border: 1px solid #94a3b8;
+	border-radius: 4px;
+	background: #fff;
+	color: #172033;
+	font: 600 12px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	cursor: pointer;
+}
+
+.pin-css-audit-header-actions button:last-child {
+	min-width: 32px;
+	font-size: 20px;
+}
+
+.pin-css-audit-content {
+	overflow: auto;
+	padding: 20px;
+}
+
+.pin-css-audit-content section {
+	margin: 0 0 22px;
+	padding: 17px;
+	border: 1px solid #d7dee8;
+	border-radius: 7px;
+	background: #fff;
+}
+
+.pin-css-audit-content h2 {
+	margin: 0 0 12px;
+	color: #172033;
+	font-size: 18px;
+}
+
+.pin-css-audit-content h3 {
+	margin: 0 0 7px;
+	font-size: 15px;
+}
+
+.pin-css-audit-help {
+	max-width: 1000px;
+	margin: 0 0 13px;
+	color: #526174;
+}
+
+.pin-css-audit-findings {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+	gap: 12px;
+}
+
+.pin-css-audit-finding {
+	padding: 13px;
+	border-left: 5px solid #64748b;
+	border-radius: 4px;
+	background: #f8fafc;
+}
+
+.pin-css-audit-finding.is-warning { border-color: #d97706; }
+.pin-css-audit-finding.is-notice { border-color: #2563eb; }
+.pin-css-audit-finding.is-info { border-color: #64748b; }
+.pin-css-audit-finding p { margin: 6px 0 0; }
+
+.pin-css-audit-facts {
+	display: grid;
+	grid-template-columns: minmax(150px, 220px) 1fr;
+	margin: 0;
+}
+
+.pin-css-audit-facts dt,
+.pin-css-audit-facts dd {
+	margin: 0;
+	padding: 7px 9px;
+	border-bottom: 1px solid #e5eaf0;
+}
+
+.pin-css-audit-facts dt { font-weight: 700; }
+
+.pin-css-audit-section-heading {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.pin-css-audit-table-clipboard {
+	display: flex;
+	justify-content: flex-end;
+	gap: 6px;
+	margin: 0 0 8px;
+}
+
+.pin-css-audit-table-wrap {
+	overflow: auto;
+	max-height: 420px;
+	border: 1px solid #d7dee8;
+}
+
+.pin-css-audit-panel table {
+	width: 100%;
+	border: 0;
+	border-collapse: collapse;
+	background: #fff;
+	color: #172033;
+	font-size: 12px;
+}
+
+.pin-css-audit-panel th,
+.pin-css-audit-panel td {
+	padding: 8px;
+	border: 0;
+	border-bottom: 1px solid #e5eaf0;
+	text-align: left;
+	vertical-align: top;
+}
+
+.pin-css-audit-panel th {
+	position: sticky;
+	top: 0;
+	background: #eef2f7;
+	font-weight: 700;
+}
+
+.pin-css-audit-url {
+	max-width: 430px;
+	overflow-wrap: anywhere;
+}
+
+.pin-css-audit-modules details {
+	margin: 8px 0;
+	padding: 10px;
+	border: 1px solid #d7dee8;
+	border-radius: 4px;
+}
+
+.pin-css-audit-modules summary { cursor: pointer; font-weight: 700; }
+.pin-css-audit-modules pre { overflow: auto; padding: 12px; background: #111827; color: #d9e2ef; }
+
+.pin-css-audit-value {
+	max-width: 360px;
+	max-height: 180px;
+	overflow: auto;
+	margin: 0;
+	padding: 7px;
+	background: #f4f6f8;
+	color: #172033;
+	font: 11px/1.4 ui-monospace, SFMono-Regular, Consolas, monospace;
+	white-space: pre-wrap;
+}
+
+.pin-css-audit-global-sections > details {
+	margin: 10px 0;
+	padding: 12px;
+	border: 1px solid #d7dee8;
+	border-radius: 5px;
+}
+
+.pin-css-audit-global-sections summary {
+	cursor: pointer;
+}
+
+.pin-css-audit-css-actions {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 14px 0 8px;
+}
+
+.pin-css-audit-css-mode {
+	color: #526174;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.pin-css-audit-css-source,
+.pin-css-audit-properties {
+	overflow: auto;
+	max-height: 520px;
+	margin: 12px 0 0;
+	padding: 14px;
+	border-radius: 4px;
+	background: #0b1020;
+	color: #c8f7d4;
+	font: 12px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace;
+	white-space: pre;
+}
+
+.pin-css-audit-properties {
+	max-height: 240px;
+}
+
+@media (max-width: 782px) {
+	.pin-css-audit-panel { inset: 8px; }
+	.pin-css-audit-header { align-items: flex-start; }
+	.pin-css-audit-facts { grid-template-columns: 1fr; }
+	.pin-css-audit-facts dd { padding-top: 0; }
+}

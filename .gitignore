@@ -1,0 +1,17 @@
+# Release artifacts: publish these as GitHub Release assets, not as source.
+/dist/
+/*.zip
+
+# Dependencies and local tooling.
+/vendor/
+/node_modules/
+__pycache__/
+*.py[cod]
+.phpunit.result.cache
+coverage/
+
+# Editor and operating-system files.
+.DS_Store
+Thumbs.db
+*.log
+*.tmp

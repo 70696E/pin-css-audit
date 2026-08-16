@@ -1,0 +1,19 @@
+* text=auto eol=lf
+
+*.php  text eol=lf
+*.js   text eol=lf
+*.css  text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+*.xml  text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+
+# Keep development-only files in GitHub, but omit them from git archive.
+/dist/** export-ignore
+/tools/** export-ignore
+/pin-css-audit/tests/** export-ignore
+/.github/** export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore
